@@ -1,0 +1,5 @@
+[
+ {"id": 1, "text": "Prefers short answers", "source": "me", "expires": null},
+ {"id": 2, "text": "Is learning Python testing", "source": "chat", "expires": null},
+ {"id": 3, "text": "Is travelling this week", "source": "chat", "expires": "2020-01-01"}
+]
